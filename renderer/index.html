@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'">
+  <title>My Computer Book</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">YOUR DEVICE, YOUR DETAILS</p>
+        <h1>My Computer Book <span class="book-icon">▤</span></h1>
+        <p class="subtitle">A little notebook for your computer.</p>
+      </div>
+      <button id="themeToggle" class="theme-button" type="button" aria-label="Toggle dark mode">
+        <span id="themeIcon">☾</span><span id="themeLabel">Dark mode</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="section-heading">
+        <div>
+          <h2>System overview</h2>
+          <p class="muted">A quick look at what's inside your PC.</p>
+        </div>
+        <button id="refreshButton" class="refresh-button" type="button">↻ Refresh</button>
+      </section>
+
+      <p id="status" class="status" role="status">Reading system information…</p>
+
+      <section class="grid">
+        <article class="info-card">
+          <div class="card-top"><span class="card-icon">▣</span><span class="card-label">PROCESSOR</span></div>
+          <h3 id="cpu">Loading…</h3>
+          <p id="cpuCores" class="card-note">CPU cores</p>
+        </article>
+        <article class="info-card">
+          <div class="card-top"><span class="card-icon">▧</span><span class="card-label">GRAPHICS</span></div>
+          <h3 id="gpu">Loading…</h3>
+          <p class="card-note">Detected graphics controller</p>
+        </article>
+        <article class="info-card">
+          <div class="card-top"><span class="card-icon">▤</span><span class="card-label">MEMORY</span></div>
+          <h3 id="ram">Loading…</h3>
+          <p id="ramAvailable" class="card-note">Available memory</p>
+        </article>
+        <article class="info-card">
+          <div class="card-top"><span class="card-icon">▱</span><span class="card-label">OPERATING SYSTEM</span></div>
+          <h3 id="os">Loading…</h3>
+          <p id="arch" class="card-note">System architecture</p>
+        </article>
+      </section>
+
+      <section class="info-card disk-card">
+        <div class="card-top"><span class="card-icon">▰</span><span class="card-label">STORAGE</span></div>
+        <div id="disks" class="disk-list"><p class="muted">Loading drives…</p></div>
+      </section>
+
+      <section class="bottom-row">
+        <div>
+          <h2>Quick settings</h2>
+          <p class="muted">Open the matching Windows settings page.</p>
+        </div>
+        <div class="settings-actions">
+          <button class="secondary-button" id="soundButton" type="button">♫ Sound settings</button>
+          <button class="secondary-button" id="displayButton" type="button">▧ Display settings</button>
+        </div>
+      </section>
+      <footer>My Computer Book <span>•</span> v0.2.0</footer>
+    </main>
+  </div>
+</body>
+</html>
